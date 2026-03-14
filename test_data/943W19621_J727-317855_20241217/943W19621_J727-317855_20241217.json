@@ -1,0 +1,86 @@
+[
+  {
+    "entity": "seizure disorder",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Reason for Visit:__page_no__1",
+    "text": "patient presents after breakthrough seizure at home"
+  },
+  {
+    "entity": "levetiracetam",
+    "entity_type": "MEDICINE",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {
+      "relations": [
+        {
+          "entity": "1000 mg",
+          "entity_score": 0.99,
+          "entity_type": "STRENGTH",
+          "entity_span": {
+            "start": 14,
+            "end": 21
+          },
+          "entity_source": "MODEL"
+        },
+        {
+          "entity": "oral",
+          "entity_score": 0.97,
+          "entity_type": "ROUTE",
+          "entity_span": {
+            "start": 22,
+            "end": 26
+          },
+          "entity_source": "MODEL"
+        },
+        {
+          "entity": "twice daily",
+          "entity_score": 0.96,
+          "entity_type": "FREQUENCY",
+          "entity_span": {
+            "start": 27,
+            "end": 38
+          },
+          "entity_source": "MODEL"
+        }
+      ],
+      "count": 3
+    },
+    "heading": "Current Medications:__page_no__1",
+    "text": "levetiracetam 1000 mg oral twice daily"
+  },
+  {
+    "entity": "eeg",
+    "entity_type": "TEST",
+    "assertion": "POSITIVE",
+    "temporality": "UPCOMING",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Disposition Plan:__page_no__2",
+    "text": "will order eeg to evaluate seizure activity"
+  },
+  {
+    "entity": "epilepsy",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CLINICAL_HISTORY",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Past Medical History:__page_no__1",
+    "text": "known epilepsy since age 12"
+  },
+  {
+    "entity": "temperature",
+    "entity_type": "VITAL_NAME",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Vital Signs:__page_no__1",
+    "text": "temperature 36.8 celsius, afebrile"
+  }
+]

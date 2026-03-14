@@ -1,0 +1,52 @@
+[
+  {
+    "entity": "syncope",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "DISCHARGE SUMMARY :: Reason for Hospitalization: syncope__page_no__1",
+    "text": "discharge summary reason for hospitalization: syncope"
+  },
+  {
+    "entity": "acute systolic chf",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Principal Problem:__page_no__1",
+    "text": "principal problem: acute systolic chf (congestive heart failure) (hcc) (poa: yes)"
+  },
+  {
+    "entity": "acute pulmonary embolism",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Active Problems:__page_no__1",
+    "text": "active problems: acute pulmonary embolism (hcc) (poa: yes)"
+  },
+  {
+    "entity": "anticoagulation",
+    "entity_type": "PROCEDURE",
+    "assertion": "POSITIVE",
+    "temporality": "UPCOMING",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Plan:__page_no__2",
+    "text": "will continue anticoagulation therapy with rivaroxaban"
+  },
+  {
+    "entity": "temperature",
+    "entity_type": "VITAL_NAME",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Vital Signs:__page_no__1",
+    "text": "temperature 37.1 celsius"
+  }
+]

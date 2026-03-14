@@ -1,0 +1,37 @@
+{
+  "file_name": "410M88588_J736-100205_20241217",
+  "entity_type_error_rate": {
+    "MEDICINE": 0.6667,
+    "PROBLEM": 0.0,
+    "PROCEDURE": 0.0818,
+    "TEST": 0.7273,
+    "VITAL_NAME": 0.1667,
+    "IMMUNIZATION": 1.0,
+    "MEDICAL_DEVICE": 0.5833,
+    "MENTAL_STATUS": 0.1667,
+    "SDOH": 1.0,
+    "SOCIAL_HISTORY": 0.3333
+  },
+  "assertion_error_rate": {
+    "POSITIVE": 0.2046,
+    "NEGATIVE": 0.4375,
+    "UNCERTAIN": 1.0
+  },
+  "temporality_error_rate": {
+    "CURRENT": 0.0086,
+    "CLINICAL_HISTORY": 0.2381,
+    "UPCOMING": 0.8889,
+    "UNCERTAIN": 0.0
+  },
+  "subject_error_rate": {
+    "PATIENT": 0.0,
+    "FAMILY_MEMBER": 0.0
+  },
+  "event_date_accuracy": 0.0,
+  "attribute_completeness": 0.9793,
+  "chart_reliability_score": 0.5635,
+  "risk_level": "HIGH",
+  "dominant_error_category": "DATE",
+  "safety_flag": true,
+  "safety_reason": "HIGH_ASSERTION_ERROR | DATE_GROUNDING_FAILURE"
+}

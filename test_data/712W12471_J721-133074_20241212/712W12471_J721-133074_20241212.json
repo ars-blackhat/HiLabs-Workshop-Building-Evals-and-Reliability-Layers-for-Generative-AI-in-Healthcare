@@ -1,0 +1,86 @@
+[
+  {
+    "entity": "chronic obstructive pulmonary disease",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CLINICAL_HISTORY",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Past Medical History:__page_no__1",
+    "text": "past medical history includes chronic obstructive pulmonary disease, emphysema"
+  },
+  {
+    "entity": "exacerbation of copd",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Reason for Admission:__page_no__1",
+    "text": "admitted for acute exacerbation of copd"
+  },
+  {
+    "entity": "albuterol",
+    "entity_type": "MEDICINE",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {
+      "relations": [
+        {
+          "entity": "inhaled",
+          "entity_score": 0.98,
+          "entity_type": "ROUTE",
+          "entity_span": {
+            "start": 9,
+            "end": 16
+          },
+          "entity_source": "MODEL"
+        },
+        {
+          "entity": "every 4 hours",
+          "entity_score": 0.95,
+          "entity_type": "FREQUENCY",
+          "entity_span": {
+            "start": 17,
+            "end": 30
+          },
+          "entity_source": "MODEL"
+        }
+      ],
+      "count": 2
+    },
+    "heading": "Medications:__page_no__2",
+    "text": "albuterol inhaled every 4 hours as needed"
+  },
+  {
+    "entity": "spirometry",
+    "entity_type": "TEST",
+    "assertion": "POSITIVE",
+    "temporality": "CLINICAL_HISTORY",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Pulmonary Function Tests:__page_no__2",
+    "text": "previous spirometry showed fev1/fvc ratio of 0.58"
+  },
+  {
+    "entity": "respiratory rate",
+    "entity_type": "VITAL_NAME",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Vital Signs:__page_no__1",
+    "text": "respiratory rate 26 breaths per minute"
+  },
+  {
+    "entity": "smoking cessation",
+    "entity_type": "PROCEDURE",
+    "assertion": "POSITIVE",
+    "temporality": "UPCOMING",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Discharge Plan:__page_no__3",
+    "text": "will refer for smoking cessation counseling at follow-up"
+  }
+]

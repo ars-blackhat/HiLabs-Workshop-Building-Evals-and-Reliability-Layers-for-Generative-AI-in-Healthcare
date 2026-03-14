@@ -1,0 +1,76 @@
+[
+  {
+    "entity": "sepsis",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Principal Diagnosis:__page_no__1",
+    "text": "principal diagnosis: sepsis due to urinary tract infection"
+  },
+  {
+    "entity": "urinary tract infection",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Infection Source:__page_no__1",
+    "text": "urinary tract infection identified as source of sepsis"
+  },
+  {
+    "entity": "vancomycin",
+    "entity_type": "MEDICINE",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {
+      "relations": [
+        {
+          "entity": "1250 mg",
+          "entity_score": 0.98,
+          "entity_type": "STRENGTH",
+          "entity_span": {
+            "start": 11,
+            "end": 18
+          },
+          "entity_source": "MODEL"
+        },
+        {
+          "entity": "IV",
+          "entity_score": 0.97,
+          "entity_type": "ROUTE",
+          "entity_span": {
+            "start": 19,
+            "end": 21
+          },
+          "entity_source": "MODEL"
+        }
+      ],
+      "count": 2
+    },
+    "heading": "Antibiotics:__page_no__2",
+    "text": "vancomycin 1250 mg IV every 12 hours"
+  },
+  {
+    "entity": "urine culture",
+    "entity_type": "TEST",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Microbiology:__page_no__2",
+    "text": "urine culture positive for e. coli, susceptible to ciprofloxacin"
+  },
+  {
+    "entity": "blood pressure",
+    "entity_type": "VITAL_NAME",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Vital Signs:__page_no__1",
+    "text": "blood pressure 88/52 mmhg on admission"
+  }
+]

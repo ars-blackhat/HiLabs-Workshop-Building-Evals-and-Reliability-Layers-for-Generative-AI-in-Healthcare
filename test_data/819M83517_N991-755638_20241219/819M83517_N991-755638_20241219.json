@@ -1,0 +1,86 @@
+[
+  {
+    "entity": "hip fracture",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Principal Diagnosis:__page_no__1",
+    "text": "principal diagnosis: left hip fracture, subcapital"
+  },
+  {
+    "entity": "hip replacement",
+    "entity_type": "PROCEDURE",
+    "assertion": "POSITIVE",
+    "temporality": "UPCOMING",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Surgical Plan:__page_no__2",
+    "text": "patient is scheduled for total hip replacement tomorrow morning"
+  },
+  {
+    "entity": "osteoporosis",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CLINICAL_HISTORY",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Past Medical History:__page_no__1",
+    "text": "history of osteoporosis, fall risk at home"
+  },
+  {
+    "entity": "morphine",
+    "entity_type": "MEDICINE",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {
+      "relations": [
+        {
+          "entity": "2 mg",
+          "entity_score": 0.99,
+          "entity_type": "STRENGTH",
+          "entity_span": {
+            "start": 8,
+            "end": 12
+          },
+          "entity_source": "MODEL"
+        },
+        {
+          "entity": "IV",
+          "entity_score": 0.97,
+          "entity_type": "ROUTE",
+          "entity_span": {
+            "start": 13,
+            "end": 15
+          },
+          "entity_source": "MODEL"
+        }
+      ],
+      "count": 2
+    },
+    "heading": "PRN Medications:__page_no__2",
+    "text": "morphine 2 mg IV q4h PRN pain"
+  },
+  {
+    "entity": "bone mineral density",
+    "entity_type": "TEST",
+    "assertion": "POSITIVE",
+    "temporality": "CLINICAL_HISTORY",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Prior Testing:__page_no__1",
+    "text": "bone mineral density scan showed t-score of -2.8"
+  },
+  {
+    "entity": "weight",
+    "entity_type": "VITAL_NAME",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Vital Signs:__page_no__1",
+    "text": "weight 58 kg"
+  }
+]

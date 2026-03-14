@@ -1,0 +1,37 @@
+{
+  "file_name": "161W10351_N993-588097_20241126",
+  "entity_type_error_rate": {
+    "MEDICINE": 0.0732,
+    "PROBLEM": 0.0,
+    "PROCEDURE": 0.1978,
+    "TEST": 0.6154,
+    "VITAL_NAME": 0.0387,
+    "IMMUNIZATION": 0.0,
+    "MEDICAL_DEVICE": 0.625,
+    "MENTAL_STATUS": 0.3077,
+    "SDOH": 0.9444,
+    "SOCIAL_HISTORY": 0.1667
+  },
+  "assertion_error_rate": {
+    "POSITIVE": 0.0809,
+    "NEGATIVE": 0.0845,
+    "UNCERTAIN": 0.6957
+  },
+  "temporality_error_rate": {
+    "CURRENT": 0.0,
+    "CLINICAL_HISTORY": 0.359,
+    "UPCOMING": 0.7632,
+    "UNCERTAIN": 0.0833
+  },
+  "subject_error_rate": {
+    "PATIENT": 0.0,
+    "FAMILY_MEMBER": 0.0
+  },
+  "event_date_accuracy": 0.1264,
+  "attribute_completeness": 0.9843,
+  "chart_reliability_score": 0.6755,
+  "risk_level": "MEDIUM",
+  "dominant_error_category": "DATE",
+  "safety_flag": false,
+  "safety_reason": ""
+}

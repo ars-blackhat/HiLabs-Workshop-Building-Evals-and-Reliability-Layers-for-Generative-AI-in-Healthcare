@@ -1,0 +1,37 @@
+{
+  "file_name": "415M99841_J619-212434_20241204",
+  "entity_type_error_rate": {
+    "MEDICINE": 0.0253,
+    "PROBLEM": 0.0,
+    "PROCEDURE": 0.3309,
+    "TEST": 0.4054,
+    "VITAL_NAME": 0.7143,
+    "IMMUNIZATION": 0.1667,
+    "MEDICAL_DEVICE": 0.7143,
+    "MENTAL_STATUS": 0.0,
+    "SDOH": 1.0,
+    "SOCIAL_HISTORY": 1.0
+  },
+  "assertion_error_rate": {
+    "POSITIVE": 0.163,
+    "NEGATIVE": 0.0714,
+    "UNCERTAIN": 0.4444
+  },
+  "temporality_error_rate": {
+    "CURRENT": 0.1056,
+    "CLINICAL_HISTORY": 0.2468,
+    "UPCOMING": 0.3704,
+    "UNCERTAIN": 0.1667
+  },
+  "subject_error_rate": {
+    "PATIENT": 0.0,
+    "FAMILY_MEMBER": 0.0
+  },
+  "event_date_accuracy": 0.0569,
+  "attribute_completeness": 0.9924,
+  "chart_reliability_score": 0.6591,
+  "risk_level": "MEDIUM",
+  "dominant_error_category": "DATE",
+  "safety_flag": true,
+  "safety_reason": "DATE_GROUNDING_FAILURE"
+}

@@ -1,0 +1,37 @@
+{
+  "file_name": "352M97319_J619-223143_20241126",
+  "entity_type_error_rate": {
+    "MEDICINE": 0.0476,
+    "PROBLEM": 0.0,
+    "PROCEDURE": 0.4026,
+    "TEST": 0.3091,
+    "VITAL_NAME": 0.1087,
+    "IMMUNIZATION": 0.6,
+    "MEDICAL_DEVICE": 0.2727,
+    "MENTAL_STATUS": 0.3333,
+    "SDOH": 0.4,
+    "SOCIAL_HISTORY": 0.0
+  },
+  "assertion_error_rate": {
+    "POSITIVE": 0.1553,
+    "NEGATIVE": 0.3095,
+    "UNCERTAIN": 0.8571
+  },
+  "temporality_error_rate": {
+    "CURRENT": 0.1003,
+    "CLINICAL_HISTORY": 0.1667,
+    "UPCOMING": 0.8125,
+    "UNCERTAIN": 0.0
+  },
+  "subject_error_rate": {
+    "PATIENT": 0.0027,
+    "FAMILY_MEMBER": 0.0
+  },
+  "event_date_accuracy": 0.1574,
+  "attribute_completeness": 0.9564,
+  "chart_reliability_score": 0.6652,
+  "risk_level": "MEDIUM",
+  "dominant_error_category": "DATE",
+  "safety_flag": true,
+  "safety_reason": "HIGH_ASSERTION_ERROR"
+}

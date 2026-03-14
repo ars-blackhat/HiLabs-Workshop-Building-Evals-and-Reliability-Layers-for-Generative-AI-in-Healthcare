@@ -1,0 +1,76 @@
+[
+  {
+    "entity": "acute kidney injury",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Active Problems:__page_no__1",
+    "text": "active: acute kidney injury, stage 2"
+  },
+  {
+    "entity": "chronic kidney disease",
+    "entity_type": "PROBLEM",
+    "assertion": "POSITIVE",
+    "temporality": "CLINICAL_HISTORY",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Past Medical History:__page_no__1",
+    "text": "history of chronic kidney disease stage 3"
+  },
+  {
+    "entity": "creatinine",
+    "entity_type": "TEST",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Labs:__page_no__2",
+    "text": "creatinine 4.2 mg/dL, baseline 1.8"
+  },
+  {
+    "entity": "iv fluids",
+    "entity_type": "MEDICINE",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {
+      "relations": [
+        {
+          "entity": "normal saline",
+          "entity_score": 0.97,
+          "entity_type": "FORM",
+          "entity_span": {
+            "start": 3,
+            "end": 16
+          },
+          "entity_source": "MODEL"
+        },
+        {
+          "entity": "150 mL/hr",
+          "entity_score": 0.95,
+          "entity_type": "DOSE",
+          "entity_span": {
+            "start": 17,
+            "end": 26
+          },
+          "entity_source": "MODEL"
+        }
+      ],
+      "count": 2
+    },
+    "heading": "Treatment:__page_no__2",
+    "text": "iv normal saline 150 mL/hr for resuscitation"
+  },
+  {
+    "entity": "nephrology consultation",
+    "entity_type": "PROCEDURE",
+    "assertion": "POSITIVE",
+    "temporality": "CURRENT",
+    "subject": "PATIENT",
+    "metadata_from_qa": {},
+    "heading": "Consultations:__page_no__2",
+    "text": "nephrology consultation placed"
+  }
+]
